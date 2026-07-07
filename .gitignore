@@ -1,0 +1,15 @@
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+
+# Xcode / XcodeGen (generated — regenerate via `xcodegen generate`)
+Example/*.xcodeproj/
+Example/.build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+
+# OS / editor
+.DS_Store
+*.log

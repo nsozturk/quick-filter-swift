@@ -1,0 +1,36 @@
+name: QuickFilterExample
+options:
+  bundleIdPrefix: com.telepenu
+  deploymentTarget:
+    iOS: "16.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+packages:
+  QuickFilterKit:
+    path: ..
+targets:
+  QuickFilterExample:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources:
+      - path: QuickFilterExample
+    dependencies:
+      - package: QuickFilterKit
+        product: QuickFilterCore
+      - package: QuickFilterKit
+        product: QuickFilterUIKit
+      - package: QuickFilterKit
+        product: QuickFilterSwiftUI
+    info:
+      path: QuickFilterExample/Info.plist
+      properties:
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.telepenu.quickfilterexample
+        TARGETED_DEVICE_FAMILY: "1"
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: NO
